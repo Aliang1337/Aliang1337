@@ -2,9 +2,9 @@
 
 <!-- Header Banner (Auto Dark/Light) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=170&section=header&text=Aliang1337&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Open%20Source%20Contributor%20%7C%20Systems%20%26%20AI%20Tooling&descAlignY=58&descSize=16&animation=fadeIn">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:dbeafe,50:3b82f6,100:1d4ed8&height=170&section=header&text=Aliang1337&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Open%20Source%20Contributor%20%7C%20Systems%20%26%20AI%20Tooling&descAlignY=58&descSize=16&animation=fadeIn">
-  <img alt="Aliang1337 Header" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=170&section=header&text=Aliang1337&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Open%20Source%20Contributor%20%7C%20Systems%20%26%20AI%20Tooling&descAlignY=58&descSize=16&animation=fadeIn">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117%2C50:1f6feb%2C100:58a6ff&height=170&section=header&text=Aliang1337&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Open%20Source%20Contributor%20%7C%20Systems%20%26%20AI%20Tooling&descAlignY=58&descSize=16&animation=fadeIn">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:dbeafe%2C50:3b82f6%2C100:1d4ed8&height=170&section=header&text=Aliang1337&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Open%20Source%20Contributor%20%7C%20Systems%20%26%20AI%20Tooling&descAlignY=58&descSize=16&animation=fadeIn">
+  <img alt="Aliang1337 Header" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117%2C50:1f6feb%2C100:58a6ff&height=170&section=header&text=Aliang1337&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Open%20Source%20Contributor%20%7C%20Systems%20%26%20AI%20Tooling&descAlignY=58&descSize=16&animation=fadeIn">
 </picture>
 
 <!-- Typing Subtitle (Auto Dark/Light) -->
@@ -104,17 +104,17 @@
 
 <a href="https://github.com/Aliang1337">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,ts,js,go,c,cpp,rust,vue,bash,linux,docker,kubernetes,nginx,git,github,githubactions,gitlab,mysql,redis,mongodb,sqlite,elasticsearch,prometheus,grafana,ansible,jenkins,aws,pytorch,tensorflow,unreal,vim,vscode,obsidian,gradle,wordpress,md&perline=12&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,ts,js,go,c,cpp,rust,vue,bash,linux,docker,kubernetes,nginx,git,github,githubactions,gitlab,mysql,redis,mongodb,sqlite,elasticsearch,prometheus,grafana,ansible,jenkins,aws,pytorch,tensorflow,unreal,vim,vscode,obsidian,gradle,wordpress,md&perline=12&theme=light">
-    <img alt="My Skills" src="https://skillicons.dev/icons?i=python,ts,js,go,c,cpp,rust,vue,bash,linux,docker,kubernetes,nginx,git,github,githubactions,gitlab,mysql,redis,mongodb,sqlite,elasticsearch,prometheus,grafana,ansible,jenkins,aws,pytorch,tensorflow,unreal,vim,vscode,obsidian,gradle,wordpress,md&perline=12&theme=dark">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Cgo%2Cc%2Ccpp%2Crust%2Cvue%2Cbash%2Clinux%2Cdocker%2Ckubernetes%2Cnginx%2Cgit%2Cgithub%2Cgithubactions%2Cgitlab%2Cmysql%2Credis%2Cmongodb%2Csqlite%2Celasticsearch%2Cprometheus%2Cgrafana%2Cansible%2Cjenkins%2Caws%2Cpytorch%2Ctensorflow%2Cunreal%2Cvim%2Cvscode%2Cobsidian%2Cgradle%2Cwordpress%2Cmd&perline=12&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Cgo%2Cc%2Ccpp%2Crust%2Cvue%2Cbash%2Clinux%2Cdocker%2Ckubernetes%2Cnginx%2Cgit%2Cgithub%2Cgithubactions%2Cgitlab%2Cmysql%2Credis%2Cmongodb%2Csqlite%2Celasticsearch%2Cprometheus%2Cgrafana%2Cansible%2Cjenkins%2Caws%2Cpytorch%2Ctensorflow%2Cunreal%2Cvim%2Cvscode%2Cobsidian%2Cgradle%2Cwordpress%2Cmd&perline=12&theme=light">
+    <img alt="My Skills" src="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Cgo%2Cc%2Ccpp%2Crust%2Cvue%2Cbash%2Clinux%2Cdocker%2Ckubernetes%2Cnginx%2Cgit%2Cgithub%2Cgithubactions%2Cgitlab%2Cmysql%2Credis%2Cmongodb%2Csqlite%2Celasticsearch%2Cprometheus%2Cgrafana%2Cansible%2Cjenkins%2Caws%2Cpytorch%2Ctensorflow%2Cunreal%2Cvim%2Cvscode%2Cobsidian%2Cgradle%2Cwordpress%2Cmd&perline=12&theme=dark">
   </picture>
 </a>
 
 <!-- Footer Wave -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=90&section=footer">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:dbeafe,50:3b82f6,100:1d4ed8&height=90&section=footer">
-  <img alt="Footer" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=90&section=footer">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117%2C50:1f6feb%2C100:58a6ff&height=90&section=footer">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:dbeafe%2C50:3b82f6%2C100:1d4ed8&height=90&section=footer">
+  <img alt="Footer" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117%2C50:1f6feb%2C100:58a6ff&height=90&section=footer">
 </picture>
 
 </div>
