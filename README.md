@@ -2,9 +2,9 @@
 
 <!-- Header Banner (Auto Dark/Light) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117%2C50:1f6feb%2C100:58a6ff&height=170&section=header&text=Aliang1337&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Open%20Source%20Contributor%20%7C%20Systems%20%26%20AI%20Tooling&descAlignY=58&descSize=16&animation=fadeIn">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:dbeafe%2C50:3b82f6%2C100:1d4ed8&height=170&section=header&text=Aliang1337&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Open%20Source%20Contributor%20%7C%20Systems%20%26%20AI%20Tooling&descAlignY=58&descSize=16&animation=fadeIn">
-  <img alt="Aliang1337 Header" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117%2C50:1f6feb%2C100:58a6ff&height=170&section=header&text=Aliang1337&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Open%20Source%20Contributor%20%7C%20Systems%20%26%20AI%20Tooling&descAlignY=58&descSize=16&animation=fadeIn">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117%2C50:1f6feb%2C100:58a6ff&height=170&section=header&text=Aliang1337&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Open%20Source%20Contributor%20%7C%20Systems%20and%20AI%20Tooling&descAlignY=58&descSize=16&animation=fadeIn">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8%2C50:3b82f6%2C100:60a5fa&height=170&section=header&text=Aliang1337&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Open%20Source%20Contributor%20%7C%20Systems%20and%20AI%20Tooling&descAlignY=58&descSize=16&animation=fadeIn">
+  <img alt="Aliang1337 Header" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117%2C50:1f6feb%2C100:58a6ff&height=170&section=header&text=Aliang1337&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Open%20Source%20Contributor%20%7C%20Systems%20and%20AI%20Tooling&descAlignY=58&descSize=16&animation=fadeIn">
 </picture>
 
 <!-- Typing Subtitle (Auto Dark/Light) -->
